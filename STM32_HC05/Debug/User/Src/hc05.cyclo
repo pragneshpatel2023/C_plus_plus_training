@@ -1,0 +1,2 @@
+../User/Src/hc05.cpp:9:1:HC05::HC05(pinStruct_t&, USART_TypeDef*, uint32_t, uint32_t, uint32_t)	1
+../User/Src/hc05.cpp:35:6:char HC05::GetChar()	2

@@ -85,8 +85,8 @@ all: main-build
 main-build: STM32_Servo.elf secondary-outputs
 
 # Tool invocations
-STM32_Servo.elf STM32_Servo.map: $(OBJS) $(USER_OBJS) C:\Users\Pragnesh\ Patel\Desktop\STM32_CPP\C_plus_plus_training\STM32_Servo\STM32F411RETX_FLASH.ld makefile objects.list $(OPTIONAL_TOOL_DEPS)
-	arm-none-eabi-g++ -o "STM32_Servo.elf" @"objects.list" $(USER_OBJS) $(LIBS) -mcpu=cortex-m4 -T"C:\Users\Pragnesh Patel\Desktop\STM32_CPP\C_plus_plus_training\STM32_Servo\STM32F411RETX_FLASH.ld" --specs=nosys.specs -Wl,-Map="STM32_Servo.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -lstdc++ -lsupc++ -Wl,--end-group
+STM32_Servo.elf STM32_Servo.map: $(OBJS) $(USER_OBJS) C:\Users\Pragnesh\ Patel\STM32CubeIDE\workspace_1.16.1\STM32_Servo\STM32F411RETX_FLASH.ld makefile objects.list $(OPTIONAL_TOOL_DEPS)
+	arm-none-eabi-g++ -o "STM32_Servo.elf" @"objects.list" $(USER_OBJS) $(LIBS) -mcpu=cortex-m4 -T"C:\Users\Pragnesh Patel\STM32CubeIDE\workspace_1.16.1\STM32_Servo\STM32F411RETX_FLASH.ld" --specs=nosys.specs -Wl,-Map="STM32_Servo.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -lstdc++ -lsupc++ -Wl,--end-group
 	@echo 'Finished building target: $@'
 	@echo ' '
 
